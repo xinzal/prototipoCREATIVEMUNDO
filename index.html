@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative MundoSE | Desenvolvimento Comportamental</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .bg-gradient-custom { background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%); }
+        .btn-primary { background-color: #f39200; transition: all 0.3s ease; color: white;}
+        .btn-primary:hover { background-color: #d88100; transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+        .card-service { background: #333; transition: transform 0.3s ease; }
+        .card-service:hover { transform: scale(1.05); }
+        .text-brand-blue { color: #1a4a7c; }
+        .text-brand-orange { color: #f39200; }
+        .bg-brand-orange-light { background-color: #fef4e5; }
+        
+        /* Ajuste para as partículas ficarem no fundo da primeira seção */
+        #particles-js { position: absolute; width: 100%; height: 100%; top: 0; left: 0; z-index: 0; }
+        .relative-z-10 { position: relative; z-index: 10; }
+    </style>
+</head>
+<body class="text-gray-800 bg-white">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-brand-blue">
+                Creative <span class="text-brand-orange">MundoSE</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#benefits" class="hover:text-brand-orange transition">Proposta</a>
+                <a href="#offer" class="hover:text-brand-orange transition">Serviços</a>
+                <a href="#about" class="hover:text-brand-orange transition">Sobre Nós</a>
+                <a href="#contact" class="hover:text-brand-orange transition">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-20 px-6 bg-gradient-custom overflow-hidden relative">
+        <div id="particles-js"></div>
+        
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center relative-z-10">
+            <div class="md:w-1/2" data-aos="fade-right">
+                <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6 text-brand-blue">
+                    Deciframos quem você é para <span class="text-brand-orange">destravar</span> quem nasceu pra ser.
+                </h1>
+                <p class="text-lg text-gray-600 mb-8 max-w-lg">
+                    Desenvolvimento pessoal e profissional através da Análise Corporal. Descubra como sua mente funciona e alcance seu verdadeiro potencial.
+                </p>
+                <a href="#contact" class="btn-primary px-8 py-4 rounded-md font-bold text-lg inline-block">
+                    AGENDAR ANÁLISE
+                </a>
+            </div>
+            <div class="md:w-1/2 mt-12 md:mt-0 relative" data-aos="fade-left">
+                <div class="bg-brand-blue absolute inset-0 rounded-full translate-x-20 -translate-y-10 opacity-10"></div>
+                <img src="inicial.png" alt="Creative MundoSE" class="relative z-10 rounded-2xl shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <section id="benefits" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-4 text-brand-blue" data-aos="fade-up">Sua Proposta de Valor</h2>
+            <p class="text-gray-500 mb-16" data-aos="fade-up">Como nosso método mudará a sua vida</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="p-6 text-center" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-brand-orange-light rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-brand-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 text-brand-blue">Autoconhecimento</h3>
+                    <p class="text-sm text-gray-500">Entenda os traços que moldam sua personalidade e suas decisões.</p>
+                </div>
+                
+                <div class="p-6 text-center" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-brand-orange-light rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-brand-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 text-brand-blue">Clareza Profissional</h3>
+                    <p class="text-sm text-gray-500">Direcionamento assertivo para sua carreira e seus negócios.</p>
+                </div>
+
+                <div class="p-6 text-center" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-brand-orange-light rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-brand-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 text-brand-blue">Relacionamentos</h3>
+                    <p class="text-sm text-gray-500">Melhore sua comunicação e conexão com as pessoas ao seu redor.</p>
+                </div>
+
+                <div class="p-6 text-center" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="w-16 h-16 bg-brand-orange-light rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-brand-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 text-brand-blue">Desbloqueio</h3>
+                    <p class="text-sm text-gray-500">Elimine crenças limitantes e destrave quem você nasceu para ser.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="offer" class="py-20 bg-gray-50 px-6">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12 text-brand-blue" data-aos="fade-up">Nossos serviços incluem</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="card-service p-8 rounded-md text-white relative overflow-hidden" data-aos="fade-up">
+                    <span class="absolute right-4 bottom-4 text-5xl opacity-10 font-bold">Serviço 1</span>
+                    <p class="text-gray-400 text-sm mb-1">Sobre o Serviço Nº 1</p>
+                    <h3 class="text-xl font-bold mb-3">Análise Corporal</h3>
+                    <p class="text-gray-300 text-sm mb-6 leading-relaxed">
+                        Um mapeamento profundo do formato do seu corpo para entender como a sua mente funciona. Descubra os seus traços predominantes e como usá-los a seu favor.
+                    </p>
+                    <button class="bg-white text-gray-900 px-6 py-2 rounded font-bold hover:bg-brand-orange hover:text-white transition">AGENDAR AGORA</button>
+                </div>
+
+                <div class="card-service p-8 rounded-md text-white relative overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                    <span class="absolute right-4 bottom-4 text-5xl opacity-10 font-bold">Serviço 2</span>
+                    <p class="text-gray-400 text-sm mb-1">Sobre o Serviço Nº 2</p>
+                    <h3 class="text-xl font-bold mb-3">Mentorias Individuais</h3>
+                    <p class="text-gray-300 text-sm mb-6 leading-relaxed">
+                        Acompanhamento personalizado focado nas suas maiores dificuldades. Vamos juntas desenhar um plano de ação para destravar sua vida pessoal e profissional.
+                    </p>
+                    <button class="bg-white text-gray-900 px-6 py-2 rounded font-bold hover:bg-brand-orange hover:text-white transition">SABER MAIS</button>
+                </div>
+
+                <div class="card-service p-8 rounded-md text-white relative overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                    <span class="absolute right-4 bottom-4 text-5xl opacity-10 font-bold">Serviço 3</span>
+                    <p class="text-gray-400 text-sm mb-1">Sobre o Serviço Nº 3</p>
+                    <h3 class="text-xl font-bold mb-3">Workshops Práticos</h3>
+                    <p class="text-gray-300 text-sm mb-6 leading-relaxed">
+                        Imersões em grupo desenhadas para proporcionar transformações rápidas através de dinâmicas comportamentais e inteligência emocional coletiva.
+                    </p>
+                    <button class="bg-white text-gray-900 px-6 py-2 rounded font-bold hover:bg-brand-orange hover:text-white transition">VER TURMAS</button>
+                </div>
+
+                <div class="card-service p-8 rounded-md text-white relative overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+                    <span class="absolute right-4 bottom-4 text-5xl opacity-10 font-bold">Serviço 4</span>
+                    <p class="text-gray-400 text-sm mb-1">Sobre o Serviço Nº 4</p>
+                    <h3 class="text-xl font-bold mb-3">Palestras Corporativas</h3>
+                    <p class="text-gray-300 text-sm mb-6 leading-relaxed">
+                        Levamos conhecimento sobre comportamento humano para sua empresa, ajudando a melhorar o clima organizacional, liderança e produtividade das equipes.
+                    </p>
+                    <button class="bg-white text-gray-900 px-6 py-2 rounded font-bold hover:bg-brand-orange hover:text-white transition">SOLICITAR ORÇAMENTO</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 relative" data-aos="fade-right">
+                <div class="bg-brand-blue absolute inset-0 rounded-full translate-x-10 translate-y-10 opacity-10"></div>
+                <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&q=80&w=600" alt="Elvira e Stelamaris" class="relative z-10 rounded-full shadow-xl">
+            </div>
+            <div class="md:w-1/2" data-aos="fade-left">
+                <h2 class="text-4xl font-bold mb-4 text-brand-blue">Sobre Nós</h2>
+                <h3 class="text-xl font-medium text-brand-orange mb-4">Elvira Pereira & Stelamaris Borduchi</h3>
+                <p class="text-gray-600 mb-8 text-sm leading-relaxed">
+                    A Creative MundoSE nasceu da nossa paixão por entender a mente humana. Unimos nossas especialidades em Análise Corporal e Desenvolvimento Comportamental para criar um espaço onde você pode se descobrir sem julgamentos. Nosso objetivo é mostrar como você pode resolver problemas e destravar sua vida usando os recursos que já existem dentro de você.
+                </p>
+                
+                <div class="flex space-x-8 mb-8 text-center md:text-left">
+                    <div>
+                        <p class="text-2xl font-bold text-gray-900">+500</p>
+                        <p class="text-xs text-gray-500 uppercase">Análises Realizadas</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl font-bold text-gray-900">1250h</p>
+                        <p class="text-xs text-gray-500 uppercase">Em Mentorias</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl font-bold text-gray-900">+100</p>
+                        <p class="text-xs text-gray-500 uppercase">Vidas Destravadas</p>
+                    </div>
+                </div>
+                
+                <a href="#contact" class="btn-primary px-8 py-3 rounded-md font-bold inline-block">FALE COM A GENTE</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-zinc-700 text-white px-6">
+        <div class="max-w-xl mx-auto text-center" data-aos="zoom-in">
+            <h2 class="text-4xl font-bold mb-4">Agende sua Análise</h2>
+            <p class="text-gray-300 mb-8 text-sm">Fale diretamente conosco pelo WhatsApp ou preencha os dados abaixo.</p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-10">
+                <a href="https://wa.me/5541998591533" target="_blank" class="flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebe57] text-white px-6 py-3 rounded-md font-bold transition">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.082 21.166c-1.503 0-2.986-.388-4.284-1.12l-4.755 1.246 1.268-4.636c-.822-1.341-1.258-2.894-1.258-4.49 0-4.912 3.996-8.908 8.908-8.908 4.913 0 8.909 3.996 8.909 8.908s-3.996 8.908-8.908 8.908z"/></svg>
+                    Falar com Stelamaris
+                </a>
+                <a href="https://wa.me/5544998560344" target="_blank" class="flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebe57] text-white px-6 py-3 rounded-md font-bold transition">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.082 21.166c-1.503 0-2.986-.388-4.284-1.12l-4.755 1.246 1.268-4.636c-.822-1.341-1.258-2.894-1.258-4.49 0-4.912 3.996-8.908 8.908-8.908 4.913 0 8.909 3.996 8.909 8.908s-3.996 8.908-8.908 8.908z"/></svg>
+                    Falar com Elvira
+                </a>
+            </div>
+
+            <div class="flex items-center justify-center gap-4 mb-8">
+                <div class="h-px bg-zinc-600 flex-1"></div>
+                <span class="text-zinc-400 text-xs tracking-widest uppercase">Ou deixe seus dados</span>
+                <div class="h-px bg-zinc-600 flex-1"></div>
+            </div>
+            
+            <form class="space-y-4">
+                <input type="text" placeholder="Seu Nome" class="w-full p-4 rounded bg-white text-gray-900 focus:ring-2 focus:ring-brand-orange outline-none">
+                <input type="text" placeholder="Sua Empresa (Opcional)" class="w-full p-4 rounded bg-white text-gray-900 focus:ring-2 focus:ring-brand-orange outline-none">
+                <input type="email" placeholder="Seu E-mail" class="w-full p-4 rounded bg-white text-gray-900 focus:ring-2 focus:ring-brand-orange outline-none">
+                <input type="tel" placeholder="Seu Telefone / WhatsApp" class="w-full p-4 rounded bg-white text-gray-900 focus:ring-2 focus:ring-brand-orange outline-none">
+                
+                <div class="flex items-start text-left text-xs text-gray-300 mt-4">
+                    <input type="checkbox" class="mt-1 mr-2" id="terms">
+                    <label for="terms">Eu aceito receber o contato e informações comerciais da Creative MundoSE.</label>
+                </div>
+                
+                <button type="submit" class="w-full btn-primary py-4 rounded-md font-bold text-lg mt-6">QUERO AGENDAR</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        // Animações originais
+        AOS.init({
+            duration: 1000,
+            once: true,
+        });
+
+        // Partículas suaves (Apenas cor e movimento sutil)
+        particlesJS("particles-js", {
+            "particles": {
+                "number": { "value": 40, "density": { "enable": true, "value_area": 800 } },
+                "color": { "value": ["#1a4a7c", "#f39200"] },
+                "shape": { "type": "circle" },
+                "opacity": { "value": 0.4, "random": false },
+                "size": { "value": 3, "random": true },
+                "line_linked": {
+                    "enable": true,
+                    "distance": 150,
+                    "color": "#1a4a7c",
+                    "opacity": 0.2,
+                    "width": 1
+                },
+                "move": {
+                    "enable": true,
+                    "speed": 1.5,
+                    "direction": "none",
+                    "random": true,
+                    "straight": false,
+                    "out_mode": "out",
+                    "bounce": false,
+                }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": {
+                    "onhover": { "enable": true, "mode": "grab" },
+                    "resize": true
+                },
+                "modes": {
+                    "grab": { "distance": 140, "line_linked": { "opacity": 0.5 } }
+                }
+            },
+            "retina_detect": true
+        });
+    </script>
+</body>
+</html>
